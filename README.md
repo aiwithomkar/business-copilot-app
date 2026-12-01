@@ -2,7 +2,11 @@
 
 Retail operations dashboard with React, FastAPI, a store assistant and supplier calling integrations.
 
-Explore sales, stock, suppliers, expenses and reports with fictional store records. Record a sale to see the stock balance change, or prepare a replenishment request. The dashboard persists edits in the browser.
+![Retail dashboard showing synthetic sales, expenses and inventory](docs/overview.png)
+
+## Try the expense ledger
+
+Open **Expenses**, choose **Add expense**, enter a description and amount, then save. The entry survives a page reload. The supplier and voice panels connect to the optional Python service.
 
 ## Run locally
 
