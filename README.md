@@ -8,6 +8,12 @@ Retail operations dashboard with React, FastAPI, a store assistant and supplier 
 
 Open **Expenses**, choose **Add expense**, enter a description and amount, then save. The entry survives a page reload. The supplier and voice panels connect to the optional Python service.
 
+<details><summary>View a saved expense</summary>
+
+![Expense ledger after adding a sample packing supplies purchase](docs/expense-ledger.png)
+
+</details>
+
 ## Run locally
 
 Node 22+ and Python 3.12+ with uv.
